@@ -1,0 +1,21 @@
+
+# Dependencias
+node_modules/
+venv/
+.venv/
+
+# Variables privadas
+.env
+.env.*
+!.env.example
+
+# Archivos generados
+dist/
+build/
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
+frontend/.expo/

@@ -1,0 +1,170 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ededed;
+  color: #333;
+}
+
+.tienda {
+  min-height: 100vh;
+}
+
+/* ENCABEZADO */
+.navbar {
+  background-color: #ffe600;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px #00000020;
+}
+
+.navbar h1 {
+  color: #222;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.boton-carrito {
+  background-color: #3483fa;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.boton-carrito:hover {
+  background-color: #2968c8;
+}
+
+/* PRESENTACIÓN */
+.presentacion {
+  text-align: center;
+  padding: 35px 15px;
+  background-color: white;
+}
+
+.presentacion h2 {
+  color: #222;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.presentacion p {
+  color: #666;
+  font-size: 16px;
+}
+
+/* CATÁLOGO */
+.catalogo {
+  max-width: 1200px;
+  width: 90%;
+  margin: 30px auto;
+}
+
+.catalogo h2 {
+  color: #333;
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+/* GRILLA DE PRODUCTOS */
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* TARJETAS */
+.producto-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px #00000015;
+  transition: 0.2s;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 12px #00000025;
+}
+
+/* IMÁGENES */
+.producto-imagen {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* INFORMACIÓN */
+.producto-info h3 {
+  color: #222;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.producto-info p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.precio {
+  display: block;
+  color: #222;
+  font-size: 23px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+/* BOTONES */
+.producto-card button {
+  background-color: #3483fa;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.producto-card button:hover {
+  background-color: #2968c8;
+}
+
+/* TABLETS */
+@media (max-width: 850px) {
+  .productos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* CELULARES */
+@media (max-width: 550px) {
+  .productos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+
+  .navbar h1 {
+    font-size: 21px;
+  }
+
+  .producto-imagen {
+    height: 200px;
+  }
+}
